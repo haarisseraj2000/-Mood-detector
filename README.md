@@ -1,9 +1,4 @@
 
----
-
-# 📘 **README – Project 2: AI Mood Detector**
-
-```markdown
 # 💬 AI Mood Detector
 
 ### 🎯 Project Overview
